@@ -1,0 +1,32 @@
+# 🚜 Simulador de Cadeia Produtiva
+
+### 🎮 Sobre o Projeto
+Um minijogo interativo onde o jogador administra uma propriedade rural virtual. O desafio é produzir alimentos (como soja e milho) garantindo a rentabilidade financeira, enquanto adota práticas sustentáveis para não degradar o solo e a água.
+
+O jogador precisará tomar decisões estratégicas como:
+* Escolher entre usar **defensivos agrícolas comuns** ou investir em **controle biológico**.
+* Decidir se preservará a **mata ciliar** (evitando erosão e protegendo os rios) ou se desmatará para expandir a plantação.
+
+O objetivo principal é mostrar, na prática, que preservar o meio ambiente também protege a produção agrícola a longo prazo! 🌱
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+*Tecnologias utilizadas no desenvolvimento do simulador:*
+
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
+
+---
+
+### 📊 Estatísticas do GitHub
+*(Lembre-se de mudar SEU_USUARIO pelo seu nome de usuário do GitHub no link abaixo)*
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=radial)
+
+---
+
+### 📫 Como me encontrar
+- 💼 [LinkedIn](Insira-seu-link-aqui)
+- 📧 [E-mail](seu-email@exemplo.com)
